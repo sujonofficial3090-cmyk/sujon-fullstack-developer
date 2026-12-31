@@ -592,7 +592,7 @@ function credPreview() {
     const card = document.createElement('div');
     card.className = 'mx-cert-preview';
     card.setAttribute('aria-hidden', 'true');
-    card.innerHTML = `<img src="${img.getAttribute('src')}" alt="" decoding="async"><span class="mx-cert-cap"><b>Holistic SEO</b> · Full-Stack SEO certificate · click to enlarge</span>`;
+    card.innerHTML = `<img src="${img.getAttribute('src')}" alt="" decoding="async"><span class="mx-cert-cap"><b>Holistic SEO</b> · Semantic SEO certificate · click to enlarge</span>`;
     document.body.append(card);
     let anim = null, open = false;
     const place = () => {
