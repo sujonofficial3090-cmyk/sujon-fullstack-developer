@@ -168,7 +168,7 @@ stats.forEach(stat => {
 window.onload = function () {
     if (window.Calendly) {
         Calendly.initBadgeWidget({
-            url: 'https://calendly.com/rokon8407/30min',
+            url: '/contact',
             text: 'Book a Discovery Call',
             color: '#10131A',
             textColor: '#ffffff'
